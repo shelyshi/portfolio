@@ -441,6 +441,38 @@ button { font: inherit; cursor: pointer; }
 /* ===== 联系 ===== */
 .contact { border-top: 1px solid var(--border); padding-bottom: 40px; }
 .contact-inner { display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+
+/* 手写签名：滚动进入视区后逐字书写 */
+.signature {
+  transform-origin: left center;
+  display: block;
+  width: min(264px, 65vw);
+  height: auto;
+  margin-top: 28px;
+  overflow: visible;
+}
+/* 手写笔画：按标准笔顺逐笔描边书写 */
+.signature .sig-reveal {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 36;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+}
+.signature.reveal { transform: translateX(240px) translateY(22px); }
+.signature.reveal.visible { transform: translateX(240px) rotate(-12deg); }
+.signature.visible .sig-reveal {
+  animation: sig-write .5s cubic-bezier(.3,.5,.4,1) forwards;
+  animation-delay: var(--delay, 0s);
+}
+@keyframes sig-write {
+  to { stroke-dashoffset: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .signature .sig-reveal { stroke-dashoffset: 0; animation: none !important; }
+}
 .contact-links { display: flex; flex-direction: column; gap: 14px; min-width: 280px; }
 .contact-links a {
   display: flex; flex-direction: column;
