@@ -1,0 +1,16 @@
+# macOS 系统文件
+.DS_Store
+**/.DS_Store
+
+# 原始设计素材（网站不引用，仅本地存档）
+tu/
+
+# WorkBuddy 内部工作记录
+.workbuddy/
+
+# 分类脑图草稿（网站未使用）
+项目分类标签.xmind
+
+# 依赖与临时文件
+node_modules/
+*.log

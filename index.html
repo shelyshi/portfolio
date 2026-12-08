@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>师学丽 · UI / UX 设计作品集</title>
+  <meta name="description" content="师学丽的 UI/UX 设计作品集，展示 B 端、AI 提效、海外产品与设计系统等领域的作品。">
+  <meta property="og:title" content="师学丽 · UI / UX 设计作品集">
+  <meta property="og:description" content="9 年经验的 UI/UX 设计师作品集">
+  <meta property="og:image" content="assets/images/cover.webp">
+  <link rel="preload" href="assets/images/sphere-clean.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 导航 -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">三悠</span>
+        <span class="brand-text">师学丽 <em>/ UI UX</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 全屏首屏：径向渐变背景 + 旋转球体 + 打字文字层 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" data-parallax="0.55"></div>
+    <div class="hero-sphere" data-parallax="0.32">
+      <img src="assets/images/sphere-clean.webp" alt="" class="sphere-img">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" data-parallax="0.14">
+      <span class="hero-kicker">UI / UX DESIGNER · HANGZHOU</span>
+      <h1 class="hero-title">
+        <span class="line1" data-type="让设计有温度">让设计有温度</span>
+        <span class="line2" data-type="让体验有逻辑">让体验有逻辑</span>
+      </h1>
+      <p class="hero-desc">9 年产品设计经验 · 专注 B 端平台 / AI 提效 / 设计系统</p>
+      <div class="hero-action-row">
+        <a class="hero-cta" href="#works">查看作品 <span class="arrow">↓</span></a>
+      </div>
+    </div>
+
+    <!-- 杭州地标：独立定位，位于描述文字下方、按钮上方偏右 -->
+    <div class="hero-marker-layer" data-parallax="0.32">
+      <span class="sphere-marker"><i class="marker-dot"></i><em>杭州</em></span>
+    </div>
+
+    <h1 class="sr-only">师学丽 · UI / UX 设计作品集 · 9 年工作经验</h1>
+    <a class="hero-bottom" href="#works">
+      <span>SCROLL TO EXPLORE</span>
+      <span class="scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- 项目区 -->
+  <section class="works section" id="works">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">SELECTED WORK</span>
+        <h2>精选项目</h2>
+      </div>
+      <p class="section-desc">从业务问题出发，用系统化设计解决问题。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="项目分类筛选"></div>
+
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="about section" id="about">
+    <div class="about-inner">
+      <div class="about-label">ABOUT ME</div>
+      <div class="about-body">
+        <h2>用设计思维，把复杂问题变简单。</h2>
+        <p>9 年 UI/UX 设计经验，擅长在复杂业务场景中梳理信息架构、建立设计规范，并推动方案落地。相信好的设计不只是装饰，而是让每一次操作都自然发生。</p>
+        <div class="skills">
+          <span>B 端产品设计</span><span>交互设计</span><span>设计系统</span><span>用户调研</span><span>数据可视化</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <footer class="contact section" id="contact">
+    <div class="contact-inner">
+      <div>
+        <span class="section-kicker">GET IN TOUCH</span>
+        <h2>期待与你交流</h2>
+      </div>
+      <div class="contact-links">
+        <a class="resume-download" href="UI设计师-9年-师学丽.pdf" download="UI设计师-9年-师学丽.pdf">
+          <span>简历</span>
+          <strong class="resume-btn"><span>下载PDF</span><span class="arrow" aria-hidden="true">↓</span></strong>
+        </a>
+        <div class="contact-phone-row">
+          <a id="contactPhone" href="#"><span>电话</span><strong></strong></a>
+          <button type="button" class="copy-phone-btn" id="copyPhone" aria-label="复制电话号码" title="复制电话号码">
+            <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </button>
+        </div>
+        <a id="contactEmail" href="#"><span>邮箱</span><strong></strong></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> 师学丽 · UI / UX Portfolio</span>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="data/projects.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
