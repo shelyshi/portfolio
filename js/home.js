@@ -79,7 +79,7 @@
       info.appendChild(tags);
       body.appendChild(info);
 
-      const hasCase = p.chapters && p.chapters.length > 0;
+      const hasCase = (p.chapters && p.chapters.length > 0) || !!p.externalUrl;
       if (hasCase) {
         // 按钮独占一行，放在外层链接内部，用 span 避免嵌套 a 标签
         const btnRow = document.createElement('div');
@@ -101,7 +101,13 @@
       if (hasCase) {
         const link = document.createElement('a');
         link.className = 'card-link';
-        link.href = 'case.html?id=' + encodeURIComponent(p.id);
+        if (p.externalUrl) {
+          link.href = p.externalUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+        } else {
+          link.href = 'case.html?id=' + encodeURIComponent(p.id);
+        }
         link.setAttribute('aria-label', '查看 ' + p.title + ' 案例');
         link.appendChild(media);
         link.appendChild(body);

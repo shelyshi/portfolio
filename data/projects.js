@@ -15,7 +15,7 @@ window.PORTFOLIO = {
   },
 
   // 全局分类（首页筛选条）
-  categories: ['全部', 'B端', 'C端', '移动端', 'Web', 'UX', '海外产品', '设计系统', '动效'],
+  categories: ['全部', 'B端', 'C端', '移动端', 'Web', 'UX', '海外产品', '设计系统', '动效', 'AI设计工作流探索'],
 
   projects: [
     {
@@ -173,6 +173,16 @@ window.PORTFOLIO = {
         { id: 'motion-device', title: '设备管理', image: 'assets/images/motion-03.gif' },
         { id: 'motion-ops', title: '监控运维', image: 'assets/images/motion-04.gif' }
       ]
+    },
+    {
+      id: 'zaobian-recipes',
+      title: '灶边小记',
+      subtitle: 'vibe coding 菜谱应用',
+      cover: 'assets/images/cover8.webp',
+      coverBreakout: true,
+      externalUrl: 'https://zaobian-recipes-23705.app.workbuddy.host/?sharecode=W7YKNH2HFQ',
+      tags: ['AI设计工作流探索', 'C端', 'Web', '移动端'],
+      labels: ['AI设计工作流探索', 'C端', 'Web', '移动端']
     }
   ]
 };
