@@ -695,6 +695,10 @@ button { font: inherit; cursor: pointer; }
   .sphere-marker em { font-size: 10px; }
   .hero-bottom { font-size: 9px; bottom: 18px; }
   .contact-links { min-width: 100%; }
+  /* 签名：窄屏取消桌面端的右移，回到标题下方左对齐，避免横向溢出 */
+  .signature { width: min(250px, 68vw); margin-top: 40px; }
+  .signature.reveal { transform: translateY(22px); }
+  .signature.reveal.visible { transform: rotate(-12deg); }
   .footer-bottom { flex-direction: column; gap: 10px; align-items: flex-start; }
   .lightbox { padding: 16px; }
 }
